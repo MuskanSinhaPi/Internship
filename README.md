@@ -1,6 +1,5 @@
 <h2> The GitHub Repository for my 2.5 month Summer Research Internship at DRDO </h2>
 <h3> Report to my Internship Project: https://muskansinhapi.github.io/InternReport/ </h3>
-<br>
 <h3> STHSL </h3>
 A pytorch implementation for the paper: <a href="https://ieeexplore.ieee.org/document/9835423">Spatial-Temporal Hypergraph Self-Supervised Learning for Crime Prediction</a> in ICDE 2022, and its approach was referred to for crime prediction on the San Francisco Crime dataset, however, owing to the low sparsity, the model's accuracy and predictive power was impacted.
 
@@ -18,7 +17,8 @@ Colab notebook for SF Crime Prediction: https://colab.research.google.com/drive/
 </li>
 
 </ol>
----
+<hr>
+<h3>Certificate</h3>
 
-##Certificate
-<a href="Internship/blob/main/certificate.jpeg"> certificate </a>
+![Certificate](certificate.jpeg)
+
