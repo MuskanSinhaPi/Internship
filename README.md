@@ -18,3 +18,7 @@ Colab notebook for SF Crime Prediction: https://colab.research.google.com/drive/
 </li>
 
 </ol>
+---
+
+##Certificate
+<a href="Internship/blob/main/certificate.jpeg"> certificate </a>
